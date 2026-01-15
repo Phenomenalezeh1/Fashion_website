@@ -1,0 +1,559 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    font-family: 'poppins', sans-serif;
+}
+
+body{
+    overflow-x: hidden;
+    max-width: 1920px;
+}
+
+.navbar{
+    display: flex;
+}
+
+.navbar nav{
+    display: flex;
+    justify-content: center;
+    margin-left: 50px;
+    margin-top: 20px;
+}
+
+.navbar nav .logo{
+    margin-right: 470px;
+}
+
+.navbar nav .nav-content{
+    display: flex;
+    margin-top: 17px;
+    gap: 30px;
+    margin-right: 30px;
+}
+
+.navbar nav .nav-content li{
+    list-style: none;
+}
+
+.navbar nav .nav-content li a{
+    text-decoration: none;
+    color: #000;
+    font-family: 'poppins';
+    font-size: 15px;
+    font-weight: 420;
+    transition: all 0.3s ease;
+}
+
+.navbar nav .nav-content li a:hover{
+    color: #E6C744;
+}
+
+.navbar nav .btn{
+    margin-top: 10px;
+    padding: 0px 12px;
+    padding-top: 8px;
+    height: 40px;
+    background-color: #000;
+    text-align: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 15px;
+    border-radius: 7px;
+    font-family: 'poppins';
+    font-weight: 420;
+    transition: all 0.3s ease;
+}
+
+.navbar nav .btn:active{
+    background-color: #E6C744;
+    color: #fff;
+}
+
+.firstblock{
+    display: flex;
+    margin-top: 20px;
+    border-radius: 30px;
+    margin-bottom: 30px;
+    margin-left: 70px;
+    width: 1220px;
+    height: 552px;
+    background-color: #F4F6F5;
+    margin-bottom: 50px;
+}
+
+.firstblock .img {
+    width: 300px;
+    height: 300px;
+    padding-top: 42px;
+    z-index: 1;
+}
+
+.firstblock .img img{
+    height: auto;
+    width: 565px; 
+    transition: all 0.4s ease;
+}
+
+.firstblock .img img:hover{
+    transform: scale(1.02);
+}
+
+.firstblock .stars{
+    padding-left: 60px;
+    height: 100px;
+    width: 100px;
+    padding-top: 40px;
+}
+
+.firstblock .star{
+    height: 100px;
+    width: 100px;
+    padding-top: 400px;
+    margin-left: 10px;
+}
+
+.lets{
+    width: 334px;
+    height: 300px;
+    background-color: 000;
+    margin-left: 70px;
+    margin-top: 50px;
+}
+
+.lets .l{
+    font-size: 65px;
+    font-weight: 800;
+    background-color: #fff;
+    padding-left: 20px;
+    transform: rotate(-4deg);
+    height: 80px;
+    flex-direction: column;
+    padding-bottom: 4px;
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    padding-top: 5px;
+}
+
+.ex{
+    font-size: 62px;
+    font-weight: 800;
+    padding-left: 20px;
+    padding-top: 10px;
+}
+
+.un{
+    font-size: 62px;
+    font-weight: 800;
+    background-color: #EBD96B;
+    width: 320px;
+    padding-left: 10px;
+    transform: rotate(-2deg);
+    padding-top: 10px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.clothes{
+    font-size: 62px;
+    font-weight: 800;
+    padding-left: 20px;
+    padding: 10px;
+}
+
+.lets p{
+    font-size: 14px;
+    padding-left: 20px;
+    padding-top: 14px;
+    font-weight: 400;
+}
+
+.lets .shop{
+    background-color: #000;
+    height: 35px;
+    width: 100px;
+    font-size: 13px;
+    margin-top: 10px;
+    margin-left: 20px;
+    border-radius: 4px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.lets .shop:active{
+    background-color: #E6C744;
+    color: #fff;
+}
+
+.secondblock{
+    display: flex;
+    width: auto;
+    height: 106px;
+    background-color: #E6C744;
+    margin-bottom: 40px;
+    display: flex;
+    padding-top: 20px;
+    gap: 20px;
+}
+
+.secondblock #images{
+    padding-left: 60px;
+    transition: all 0.5s ease;
+}
+
+.secondblock #images img{
+    height: 50px;
+    margin-top: 10px;
+} 
+
+.secondblock .lacoste{
+    padding-top: 0;
+    padding-bottom: 16px;
+}
+
+.secondblock #images:hover{
+    transform: scale(1.1);
+}
+
+.thirdblock img{
+    height: auto;
+    width: 250px;
+    margin-left: 90px;
+}
+
+.fourthblock{
+    width: 1220px;
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    display: flex;
+    margin-bottom: 40px;
+    margin-top: 50px;
+    margin-left: 65px;
+}
+
+.fourthblock .carousel{
+    width: 350px;
+    height: 600px;
+    background-color: 000;
+    border-radius: 12px
+}
+
+.fourthblock .carousel .blc{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+    padding-left: 3px;
+}
+
+.fourthblock .carousel .blc .item h3{
+    font-weight: 430;
+}
+
+.fourthblock .carousel .blc .item p{
+    font-weight: 400;
+    color: #7F7F7F;
+}
+
+.fourthblock .carousel img{
+    transition: all 0.5s ease;
+}
+
+.fourthblock .carousel img:hover{
+    transform: scale(1.04);
+}
+
+.fifthblock{
+    width: 1440px;
+    height: 568px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 80px;
+    background: #E0C340;
+    background: linear-gradient(180deg, rgba(224, 195, 64, 1) 11%, rgba(230, 199, 68, 1) 38%, rgba(229, 198, 67, 1) 100%);
+}
+
+.payday{
+    width: 424px;
+    height: 430px;
+    margin: 0;
+    background-color: 000;
+    margin-left: 160px;
+    margin-top: 30px;
+}
+
+.payday .pay{
+    font-size: 60px;
+    font-weight: 900;
+    font-family: 'poppins';
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    width: 280px;
+    height: 80px;
+    padding-left: 12px;
+    padding-right: 22px;
+    transform: rotate(-3deg);
+}
+
+.payday .sale{
+     font-size: 60px;
+    font-weight: 900;
+    font-family: 'poppins';
+}
+
+.payday p{
+    font-size: 16px;
+    font-family: 'poppins';
+    font-weight: 500;
+    padding-top: 20px;
+}
+
+.payday h3{
+    font-size: 20px;
+    padding-top: 25px;
+}
+
+.payday .shop{
+    background-color: #000;
+    height: 40px;
+    width: 110px;
+    font-size: 13px;
+    margin-top: 30px;
+    border-radius: 4px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.2s ease;
+}
+
+.fifthblock .stare{
+    display: flex;
+    margin: 0;
+    padding-left: 40px;
+
+}
+
+.fifthblock .staree{
+    padding-left: 0;
+    padding-left: 20px;
+    margin-top: -290px;
+}
+
+.payday .shop:active{
+    border: 1px solid #000;
+    background-color: transparent;
+    color: #000;
+    font-weight: 600;
+}
+
+.sixthblock img{
+    height: auto;
+    width: 250px;
+    margin-left: 110px;
+}
+
+.seventhblock{
+    margin-top: 40px;
+    width: auto;
+    display: flex;
+    margin-bottom: 70px;
+    gap: 70px;
+    justify-content: center;
+}
+
+.seventhblock .trend{
+    height: 390px;
+    width: 480px; 
+}
+
+.seventhblock .trend .blc{
+    display: flex;
+    justify-content: space-between;
+}
+
+.seventhblock .trend .blc .item h3{
+    font-size: 18px;
+    font-weight: 430;
+}
+
+.seventhblock .trend .blc .item p{
+    font-weight: 400;
+    color: #7F7F7F;
+    font-size: 15px;
+}
+
+.seventhblock .trend .blc .item {
+    margin-left: 15px;
+    margin-top: 5px;
+}
+
+.seventhblock .trend img{
+    transition: all 0.4s ease;
+}
+
+.seventhblock .trend img:hover{
+    transform: scale(1.03);
+}
+
+.eightblock{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.join{
+    width: auto;
+    height: 400px;
+    background-color: #E0C340;
+    display: flex;
+    justify-content: center;
+}
+
+.join .text{
+    display: grid;
+    place-items: center;
+    margin-top: 50px;
+}
+
+.join .text h3{
+    line-height: 1.1;
+    font-weight: 730;
+    color: #fff;
+    font-size: 26px;
+    text-align: center;
+}
+
+.join .text p{
+    margin-top: -130px;
+    font-size: 15px;
+    color: #fff;
+}
+
+.form{
+    margin-top: -200px;
+    padding: 6px 12px;
+    background-color: #fff;
+    border-radius: 4px;
+}
+
+.form form button{
+    background-color: #000;
+    padding: 8px 20px;
+    border: none;
+    outline: none;
+    color: #fff;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 430;
+    margin-left: 10px;
+    transition: all 0.3s ease;
+}
+
+.form form input{
+    width: 200px;
+    background-color: transparent;
+    outline: none;
+    border: none;
+}
+
+.form form button:active{
+    background-color: #E0C340;
+}
+
+footer .footer{
+    width: auto;
+    height: 300px;
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer .footer .blo{
+    width: 1300px;
+    height: 200px;
+    display: flex;
+    gap: 40px;
+    margin-left: 30px;
+}
+
+footer .footer .blo .fa{
+    width: 300px;
+    height: 200px;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+footer .footer .blo .fa h3{
+    font-weight: 800;
+    color: #fff;
+}
+
+footer .footer .blo .fa p{
+    font-size: 15px;
+    font-weight: 400;
+    padding-top: 20px;
+    color: #8E8E8E;
+    line-height: 1.1;
+}
+
+footer .footer .blo .fa .icons{
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    padding-top: 26px;
+    margin: 0;
+    margin-left: -40px;
+}
+
+footer .footer .blo .fa .icons li a{
+    text-decoration: none;
+    color: #E0C340;
+    font-size: 25px;  
+    transition: all 0.3s ease; 
+}
+
+footer .footer .blo #comp{
+    margin-left: 250px;
+}
+
+footer .footer .blo #comp p{
+    color: #7F7F7F;
+    transition: all 0.3s ease;
+}
+
+footer .footer .blo .fa .icons li a:active{
+    color: #7F7F7F;
+}
+
+footer .footer .blo #comp p:hover{
+    color: #E0C340;
+    cursor: pointer;
+}
+
+footer .footer .blo #qui p:hover{
+    color: #E0C340;
+    cursor: pointer;
+}
+
+footer .footer .blo #qui p{
+    transition: all 0.3s ease;
+}
+
+footer .footer .blo #legal p:hover{
+    color: #E0C340;
+}
+
+footer .footer .blo #legal p{
+    transition: all 0.3s ease;
+}
+
